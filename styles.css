@@ -87,7 +87,7 @@ html[data-theme="light"] .i-moon { display:block; fill:currentColor; stroke:none
 .menu-toggle { display:none; background:none; border:0; color:var(--text); font-size:1.5rem; cursor:pointer; }
 
 /* ===== Hero ===== */
-.hero { position:relative; min-height:100vh; display:flex; align-items:center; padding-top:68px; overflow:hidden; }
+.hero { position:relative; min-height:100vh; display:flex; align-items:center; padding-top:68px; padding-bottom:clamp(48px,8vh,88px); overflow:hidden; }
 .oilfield { position:absolute; inset:0; z-index:0; width:100%; height:100%; }
 .hero-shade { content:""; position:absolute; inset:0; z-index:1;
   background:linear-gradient(90deg,var(--negro) 6%,rgba(16,19,15,.78) 42%,rgba(16,19,15,.35) 100%),linear-gradient(0deg,var(--negro),transparent 55%); }
